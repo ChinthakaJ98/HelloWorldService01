@@ -1,0 +1,7 @@
+{
+    "MI.LEGACY_EXPRESSION_ENABLED": false,
+    "MI.SERVER_PATH": "/Users/chinthaka_jayatilake/.wso2-mi/micro-integrator/wso2mi-4.6.0",
+    "MI.JAVA_HOME": "/Users/chinthaka_jayatilake/.wso2-mi/java/jdk-21.0.10+7/Contents/Home",
+    "MI.suppressServerUpdateNotification": true,
+    "MI.useLocalMaven": false
+}
